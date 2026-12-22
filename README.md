@@ -1,4 +1,4 @@
-# SOC387 Policy Analysis Project: Compassionate Intervention Act in Alberta
+# Policy Analysis: The Compassionate Intervention Act in Alberta
 Final policy analysis project for University of Toronto course SOC387: Family Policy. Completed December 2025.
 
 Qualitative content analysis study.
